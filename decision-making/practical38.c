@@ -1,3 +1,14 @@
+/* a power company calc an electricity bill based on units consumed:
+first 100 units-->2/unit
+next 200 units--->3/unit
+next 300 units--->5/unit
+above 600 units--->7/unit
+
+if the total bill exceeds 2000, add a 10% surcharge
+add a fixed service charge of 100
+
+
+*/
 #include <stdio.h>
 
 int main() {
